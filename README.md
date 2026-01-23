@@ -78,6 +78,11 @@ This dashboard UI can be used for:
 📊 Data visualization projects
 
 ---
+
+## 📄 License
+This project is licensed under the MIT License.
+
+---
 👤 Author
 Piyush Kumar
 
