@@ -10,6 +10,10 @@
 A modern and responsive <b>Admin Dashboard</b> built using <b>React.js</b>, designed for managing e-commerce analytics such as sales, orders, and customers.
 </p>
 
+🔗 GitHub Repo: [Link](https://github.com/mr-piyushkr/shopping-admin-dashboard.git)
+
+🌐 Live Demo: [Link](https://shopping-admin-dashboard.vercel.app/)
+
 ---
 
 ## ✨ Key Features
